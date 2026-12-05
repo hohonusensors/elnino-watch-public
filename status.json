@@ -1,0 +1,11 @@
+{
+ "generated_utc": "2026-12-05T18:10:27+00:00",
+ "as_of": "2026-12-04",
+ "stale_stations": [],
+ "cpc_stale": [],
+ "hohonu_held": {
+  "hohonu-293": "only 12 of the last 30 days have enough data (needs 20)"
+ },
+ "size_kb": 138,
+ "history_kb": 5690
+}
